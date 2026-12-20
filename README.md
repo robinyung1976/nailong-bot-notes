@@ -1,0 +1,11 @@
+# nailong-bot-notes
+
+Datawhale 组队学习「桌面陪伴机器人开发」第 87 期 · 学习笔记打卡。
+
+教程：https://nailong.nekokax.com （GitHub: lucklyduck/nailongBotWiki）
+
+## 笔记目录
+
+| Task | 主题 | 笔记 |
+|---|---|---|
+| Task1 | 动手组装机器人 | [Task1打卡笔记.md](Task1打卡笔记.md) |
