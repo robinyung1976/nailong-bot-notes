@@ -81,5 +81,5 @@
 
 ## 6. 打卡材料
 
-- 完整演示视频链接：https://github.com/robinyung1976/nailong-bot-notes/blob/main/videos/task3_演示_cellular.m4v
+- 完整演示视频链接：https://github.com/robinyung1976/nailong-bot-notes/blob/main/videos/task4_计算_540p.mp4
 - 笔记分享链接：https://github.com/robinyung1976/nailong-bot-notes/blob/main/Task4打卡笔记.md
