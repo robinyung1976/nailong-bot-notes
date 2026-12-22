@@ -16,3 +16,4 @@ Datawhale 组队学习「桌面陪伴机器人开发」第 87 期 · 学习笔�
 ## 演示视频
 
 - Task3 演示（对话 + 走路 + 笑）：[videos/task3_演示_cellular.m4v](videos/task3_演示_cellular.m4v)
+- Task4 计算演示（云端 MCP 计算器）：[videos/task4_计算_540p.mp4](videos/task4_计算_540p.mp4)
